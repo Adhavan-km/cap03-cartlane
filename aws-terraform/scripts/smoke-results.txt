@@ -1,0 +1,14 @@
+PASS  health (200)
+PASS  version (200)
+PASS  version has git_sha
+PASS  frontend (200)
+PASS  frontend html
+PASS  static js (200)
+PASS  search (200)
+PASS  search items
+PASS  page size too big (400)
+PASS  product detail (200)
+PASS  unknown sku (404)
+----
+passed=11 failed=0
+ALL PASS
